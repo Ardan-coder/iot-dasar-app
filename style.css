@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap');
+
+*, html {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    cursor: url('assets/cursor.png'), auto;
+    font-family: "Titillium Web", sans-serif;
+}
+
+.layouts {
+    max-width: 476px;
+    background-color: rgb(242, 242, 242);
+    margin: 0 auto;
+    height: 100vh;
+    border: 1px solid;
+    position: relative;
+}
+
+.navbar {
+     background-color: rgb(52, 98, 246);
+     padding: 16px;
+     text-align: center;
+     color: white;
+     font-weight: 900;
+}
+
+.navbar h3 {
+    color: white;
+    font-weight: 900;
+}
+.items {
+    display: flex;
+    flex-direction: column;
+    background-color: blueviolet;
+    height: calc(100vh - 100px);
+    overflow-y: scroll;
+    padding: 8px;
+    background-color: white;
+    box-shadow: 0px 0 px 4px 1px #918517; 
+}
+
+.item-image {
+    width: 50%;
+}
+
+.item-submit {
+    cursor: pointer;
+    background-color: #579fff;
+    padding: 4px 8px;
+    padding-bottom: 0%;
+}
+
+.bottombar {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: #579fff;
+    width: 100%;
+}
+
+.bottombar ul {
+    display: flex;
+    width: 100%;
+    list-style-type: none;
+    padding: 8px;
+}
+
+.bottombar ul li {
+    flex: 1;
+    text-align: center;
+}
+
+.bottombar ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: x-large;
+    display: block;
+}
+
+.bottombar ul li a:hover {
+    scale: 120%;
+    transition: all 0.3s ease-in-out;
+}
